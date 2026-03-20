@@ -116,7 +116,7 @@ def main():
     ticket_repo = DbTicketRepository(db)
     employee_repo = DbEmployeeRepository(db)
 
-    '''try:
+    try:
         flight_id = test_flight_repository(flight_repo)
         test_employee_repository(employee_repo)
         if flight_id:
@@ -125,7 +125,10 @@ def main():
 
     except Exception as e:
         print(f"\nTest failed: {e}")
-        logger.error(f"Test failed: {e}", exc_info=True)'''
+        logger.error(f"Test failed: {e}", exc_info=True)
+
+    finally:
+        db.close_connection()
 
 if __name__ == "__main__":
     main()

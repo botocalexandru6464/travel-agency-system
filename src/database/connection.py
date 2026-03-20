@@ -13,9 +13,15 @@ class DatabaseConnection:
             config.read(self.config_file)
             db_name = config['database']['name']
             self.connection = sqlite3.connect(db_name)
+            self.connection.execute("PRAGMA foreign_keys = ON")
             self.connection.row_factory = sqlite3.Row
             self._create_tables()
         return self.connection
+
+    def close_connection(self):
+        if self.connection:
+            self.connection.close()
+            self.connection = None
 
     def _create_tables(self):
         cursor = self.connection.cursor()
