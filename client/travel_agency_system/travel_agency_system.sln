@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37111.16 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "travel_agency_system", "travel_agency_system.vcxproj", "{DDF830AB-23C3-425A-B30C-6E184CAD30A0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DDF830AB-23C3-425A-B30C-6E184CAD30A0}.Debug|x64.ActiveCfg = Debug|x64
+		{DDF830AB-23C3-425A-B30C-6E184CAD30A0}.Debug|x64.Build.0 = Debug|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {198C1F30-15C9-4477-A89C-433711E13506}
+	EndGlobalSection
+EndGlobal

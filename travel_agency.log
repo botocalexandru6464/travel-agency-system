@@ -31,3 +31,61 @@
 2026-03-20 17:15:43,717 - src.repository.db_ticket_repository - INFO - Ticket 1 purchased successfully
 2026-03-20 17:15:43,717 - src.repository.db_flight_repository - INFO - Searching flights: Paris on 2024-03-20
 2026-03-20 17:15:43,718 - src.repository.db_flight_repository - INFO - Found 2 flights
+2026-03-23 10:16:57,737 - root - INFO - Logging configured successfully
+2026-03-23 10:16:57,738 - src.repository.db_flight_repository - INFO - Searching flights: Paris on 2024-03-20
+2026-03-23 10:16:57,747 - src.repository.db_flight_repository - INFO - Found 2 flights
+2026-03-23 10:16:57,747 - src.repository.db_flight_repository - INFO - Getting all flights with available seats
+2026-03-23 10:16:57,748 - src.repository.db_flight_repository - INFO - Found 4 flights with seats
+2026-03-23 10:16:57,748 - src.repository.db_flight_repository - INFO - Updating flight 1: sold 2 seats
+2026-03-23 10:16:57,754 - src.repository.db_flight_repository - INFO - Flight 1 updated successfully
+2026-03-23 10:16:57,754 - src.repository.db_flight_repository - INFO - Searching flights: Paris on 2024-03-20
+2026-03-23 10:16:57,755 - src.repository.db_flight_repository - INFO - Found 2 flights
+2026-03-23 10:16:57,755 - src.repository.db_employee_repository - INFO - Looking up employee: alex64
+2026-03-23 10:16:57,755 - src.repository.db_employee_repository - INFO - Employee found: alex64
+2026-03-23 10:16:57,755 - src.repository.db_employee_repository - INFO - Authentication attempt for: alex64
+2026-03-23 10:16:57,755 - src.repository.db_employee_repository - INFO - Looking up employee: alex64
+2026-03-23 10:16:57,756 - src.repository.db_employee_repository - INFO - Employee found: alex64
+2026-03-23 10:16:57,756 - src.repository.db_employee_repository - INFO - Authentication successful: alex64
+2026-03-23 10:16:57,756 - src.repository.db_employee_repository - INFO - Authentication attempt for: alex64
+2026-03-23 10:16:57,756 - src.repository.db_employee_repository - INFO - Looking up employee: alex64
+2026-03-23 10:16:57,757 - src.repository.db_employee_repository - INFO - Employee found: alex64
+2026-03-23 10:16:57,757 - src.repository.db_employee_repository - WARNING - Authentication failed: alex64
+2026-03-23 10:16:57,757 - src.repository.db_employee_repository - INFO - Authentication attempt for: nonexistent
+2026-03-23 10:16:57,757 - src.repository.db_employee_repository - INFO - Looking up employee: nonexistent
+2026-03-23 10:16:57,757 - src.repository.db_employee_repository - WARNING - Employee not found: nonexistent
+2026-03-23 10:16:57,758 - src.repository.db_employee_repository - WARNING - Authentication failed: nonexistent
+2026-03-23 10:16:57,758 - src.repository.db_flight_repository - INFO - Searching flights: Paris on 2024-03-20
+2026-03-23 10:16:57,758 - src.repository.db_flight_repository - INFO - Found 2 flights
+2026-03-23 10:16:57,758 - src.repository.db_ticket_repository - INFO - Purchasing ticket for Mr. Smith
+2026-03-23 10:16:57,763 - src.repository.db_ticket_repository - INFO - Ticket 2 purchased successfully
+2026-03-23 10:16:57,763 - src.repository.db_flight_repository - INFO - Searching flights: Paris on 2024-03-20
+2026-03-23 10:16:57,764 - src.repository.db_flight_repository - INFO - Found 2 flights
+2026-03-23 10:20:13,558 - root - INFO - Logging configured successfully
+2026-03-23 10:20:13,559 - src.repository.db_flight_repository - INFO - Searching flights: Paris on 2024-03-20
+2026-03-23 10:20:13,562 - src.repository.db_flight_repository - INFO - Found 2 flights
+2026-03-23 10:20:13,562 - src.repository.db_flight_repository - INFO - Getting all flights with available seats
+2026-03-23 10:20:13,563 - src.repository.db_flight_repository - INFO - Found 4 flights with seats
+2026-03-23 10:20:13,563 - src.repository.db_flight_repository - INFO - Updating flight 1: sold 2 seats
+2026-03-23 10:20:13,574 - src.repository.db_flight_repository - INFO - Flight 1 updated successfully
+2026-03-23 10:20:13,574 - src.repository.db_flight_repository - INFO - Searching flights: Paris on 2024-03-20
+2026-03-23 10:20:13,574 - src.repository.db_flight_repository - INFO - Found 2 flights
+2026-03-23 10:20:13,575 - src.repository.db_employee_repository - INFO - Looking up employee: alex64
+2026-03-23 10:20:13,575 - src.repository.db_employee_repository - INFO - Employee found: alex64
+2026-03-23 10:20:13,575 - src.repository.db_employee_repository - INFO - Authentication attempt for: alex64
+2026-03-23 10:20:13,575 - src.repository.db_employee_repository - INFO - Looking up employee: alex64
+2026-03-23 10:20:13,575 - src.repository.db_employee_repository - INFO - Employee found: alex64
+2026-03-23 10:20:13,576 - src.repository.db_employee_repository - INFO - Authentication successful: alex64
+2026-03-23 10:20:13,576 - src.repository.db_employee_repository - INFO - Authentication attempt for: alex64
+2026-03-23 10:20:13,576 - src.repository.db_employee_repository - INFO - Looking up employee: alex64
+2026-03-23 10:20:13,576 - src.repository.db_employee_repository - INFO - Employee found: alex64
+2026-03-23 10:20:13,576 - src.repository.db_employee_repository - WARNING - Authentication failed: alex64
+2026-03-23 10:20:13,576 - src.repository.db_employee_repository - INFO - Authentication attempt for: nonexistent
+2026-03-23 10:20:13,576 - src.repository.db_employee_repository - INFO - Looking up employee: nonexistent
+2026-03-23 10:20:13,577 - src.repository.db_employee_repository - WARNING - Employee not found: nonexistent
+2026-03-23 10:20:13,577 - src.repository.db_employee_repository - WARNING - Authentication failed: nonexistent
+2026-03-23 10:20:13,577 - src.repository.db_flight_repository - INFO - Searching flights: Paris on 2024-03-20
+2026-03-23 10:20:13,577 - src.repository.db_flight_repository - INFO - Found 2 flights
+2026-03-23 10:20:13,577 - src.repository.db_ticket_repository - INFO - Purchasing ticket for Mr. Smith
+2026-03-23 10:20:13,583 - src.repository.db_ticket_repository - INFO - Ticket 3 purchased successfully
+2026-03-23 10:20:13,584 - src.repository.db_flight_repository - INFO - Searching flights: Paris on 2024-03-20
+2026-03-23 10:20:13,584 - src.repository.db_flight_repository - INFO - Found 2 flights

@@ -25,3 +25,21 @@ Week 4:
   - Database configuration from config file
   - Created database connection helper
   - Ran tests on the implemented functionalities
+
+-----
+
+Week 6:
+- **Method:** Added `client` folder to main branch
+- **Changes:** Implemented the client-side application in C++ using Qt Widgets
+- **Repository Interfaces + In-Memory Implementations:**
+  - `IFlightRepository.h` / `InMemoryFlightRepository.h`
+  - `ITicketRepository.h` / `InMemoryTicketRepository.h`
+  - `IEmployeeRepository.h` / `InMemoryEmployeeRepository.h`
+- **Services:**
+  - `FlightService.h` - flight search and seat management
+  - `EmployeeService.h` - authentication
+  - `TicketService.h` - ticket purchasing
+- **UI (Qt Widgets):**
+  - `travel_agency_system.ui` - login window
+  - `MainWindow.ui` - flight search and listing
+  - `BuyTicketWindow.ui` - ticket purchasing with tourist management
