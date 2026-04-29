@@ -117,7 +117,7 @@
    <widget class="QPushButton" name="buyTicketButton">
     <property name="geometry">
      <rect>
-      <x>150</x>
+      <x>70</x>
       <y>250</y>
       <width>141</width>
       <height>24</height>
@@ -125,6 +125,19 @@
     </property>
     <property name="text">
      <string>Buy Ticket for Selected</string>
+    </property>
+   </widget>
+   <widget class="QPushButton" name="viewTicketsButton">
+    <property name="geometry">
+     <rect>
+      <x>230</x>
+      <y>250</y>
+      <width>141</width>
+      <height>24</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>View Tickets</string>
     </property>
    </widget>
   </widget>

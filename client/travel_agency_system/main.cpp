@@ -1,10 +1,20 @@
-#include "travel_agency_system.h"
 #include <QtWidgets/QApplication>
+#include "travel_agency_system.h"
+#include <winsock2.h>
 
-int main(int argc, char *argv[])
+#pragma comment(lib, "ws2_32.lib")
+
+int main(int argc, char* argv[])
 {
-    QApplication app(argc, argv);
-    travel_agency_system window;
-    window.show();
-    return app.exec();
+    WSADATA wsaData;
+    WSAStartup(MAKEWORD(2, 2), &wsaData);
+
+    QApplication a(argc, argv);
+    travel_agency_system w;
+    w.show();
+
+    int result = a.exec();
+
+    WSACleanup();
+    return result;
 }

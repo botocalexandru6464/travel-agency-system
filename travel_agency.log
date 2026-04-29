@@ -89,3 +89,5 @@
 2026-03-23 10:20:13,583 - src.repository.db_ticket_repository - INFO - Ticket 3 purchased successfully
 2026-03-23 10:20:13,584 - src.repository.db_flight_repository - INFO - Searching flights: Paris on 2024-03-20
 2026-03-23 10:20:13,584 - src.repository.db_flight_repository - INFO - Found 2 flights
+2026-04-29 08:14:11,482 - root - INFO - Logging configured successfully
+2026-04-29 08:26:20,169 - root - INFO - Logging configured successfully

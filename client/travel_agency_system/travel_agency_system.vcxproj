@@ -40,6 +40,11 @@
   <PropertyGroup Label="UserMacros" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
   </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\Alex\PycharmProjects\travel-agency-system\proto\cpp_out</AdditionalIncludeDirectories>
+    </ClCompile>
+  </ItemDefinitionGroup>
   <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'" Label="Configuration">
     <ClCompile>
       <MultiProcessorCompilation>true</MultiProcessorCompilation>
@@ -56,15 +61,19 @@
     <QtRcc Include="travel_agency_system.qrc" />
     <QtUic Include="BuyTicketWindow.ui" />
     <QtUic Include="MainWindow.ui" />
+    <QtUic Include="TicketsWindow.ui" />
     <QtUic Include="travel_agency_system.ui" />
     <QtMoc Include="travel_agency_system.h" />
+    <ClCompile Include="..\..\..\PycharmProjects\travel-agency-system\proto\cpp_out\travel_agency.pb.cc" />
     <ClCompile Include="BuyTicketWindow.cpp" />
     <ClCompile Include="MainWindow.cpp" />
+    <ClCompile Include="TicketsWindow.cpp" />
     <ClCompile Include="travel_agency_system.cpp" />
     <ClCompile Include="main.cpp" />
   </ItemGroup>
   <ItemGroup>
     <QtMoc Include="BuyTicketWindow.h" />
+    <ClInclude Include="..\..\..\PycharmProjects\travel-agency-system\proto\cpp_out\travel_agency.pb.h" />
     <ClInclude Include="Employee.h" />
     <ClInclude Include="EmployeeService.h" />
     <ClInclude Include="Flight.h" />
@@ -76,9 +85,12 @@
     <ClInclude Include="InMemoryTicketRepository.h" />
     <ClInclude Include="ITicketRepository.h" />
     <QtMoc Include="MainWindow.h" />
+    <QtMoc Include="NotificationListener.h" />
+    <ClInclude Include="ServerRepository.h" />
     <ClInclude Include="Ticket.h" />
     <ClInclude Include="TicketService.h" />
-    <ClInclude Include="Tourist.h" />
+    <QtMoc Include="TicketsWindow.h" />
+    <ClInclude Include="TouristModel.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Condition="Exists('$(QtMsBuild)\qt.targets')">

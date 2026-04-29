@@ -1,12 +1,7 @@
 #pragma once
 #include <QtWidgets/QMainWindow>
 #include "ui_travel_agency_system.h"
-#include "EmployeeService.h"
-#include "InMemoryEmployeeRepository.h"
-#include "FlightService.h"
-#include "InMemoryFlightRepository.h"
-#include "TicketService.h"
-#include "InMemoryTicketRepository.h"
+#include "ServerRepository.h"
 
 class travel_agency_system : public QMainWindow {
     Q_OBJECT
@@ -20,12 +15,5 @@ private slots:
 
 private:
     Ui::travel_agency_systemClass ui;
-
-    InMemoryEmployeeRepository employeeRepo;
-    InMemoryFlightRepository flightRepo;
-    InMemoryTicketRepository ticketRepo;
-
-    EmployeeService employeeService;
-    FlightService flightService;
-    TicketService ticketService;
+    ServerRepository serverRepo;
 };

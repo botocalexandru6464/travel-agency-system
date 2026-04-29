@@ -1,31 +1,27 @@
 import sqlite3
 import configparser
-import os
+import threading
+import logging
 
 class DatabaseConnection:
     def __init__(self, config_file='config/database.ini'):
         self.config_file = config_file
         self.connection = None
+        self.lock = threading.Lock()
 
     def get_connection(self):
         if self.connection is None:
             config = configparser.ConfigParser()
             config.read(self.config_file)
-            db_name = config['database']['name']
-            self.connection = sqlite3.connect(db_name)
-            self.connection.execute("PRAGMA foreign_keys = ON")
+            db_name = config.get('database', 'name', fallback='travel_agency.db')
+            self.connection = sqlite3.connect(db_name, check_same_thread=False)
             self.connection.row_factory = sqlite3.Row
+            self.connection.execute("PRAGMA foreign_keys = ON")
             self._create_tables()
         return self.connection
 
-    def close_connection(self):
-        if self.connection:
-            self.connection.close()
-            self.connection = None
-
     def _create_tables(self):
         cursor = self.connection.cursor()
-
         cursor.execute('''
             CREATE TABLE IF NOT EXISTS flights (
                 id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -36,7 +32,6 @@ class DatabaseConnection:
                 available_seats INTEGER NOT NULL
             )
         ''')
-
         cursor.execute('''
             CREATE TABLE IF NOT EXISTS employees (
                 id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -45,7 +40,6 @@ class DatabaseConnection:
                 name TEXT NOT NULL
             )
         ''')
-
         cursor.execute('''
             CREATE TABLE IF NOT EXISTS tickets (
                 id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -57,7 +51,6 @@ class DatabaseConnection:
                 FOREIGN KEY (flight_id) REFERENCES flights (id)
             )
         ''')
-
         cursor.execute('''
             CREATE TABLE IF NOT EXISTS tourists (
                 id INTEGER PRIMARY KEY AUTOINCREMENT,
@@ -66,5 +59,9 @@ class DatabaseConnection:
                 FOREIGN KEY (ticket_id) REFERENCES tickets (id)
             )
         ''')
-
         self.connection.commit()
+
+    def close_connection(self):
+        if self.connection:
+            self.connection.close()
+            self.connection = None

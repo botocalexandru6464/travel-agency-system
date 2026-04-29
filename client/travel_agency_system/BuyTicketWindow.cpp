@@ -2,10 +2,10 @@
 #include <QInputDialog>
 #include <QMessageBox>
 
-BuyTicketWindow::BuyTicketWindow(Flight flight, TicketService& ticketService, QWidget* parent)
+BuyTicketWindow::BuyTicketWindow(Flight flight, ServerRepository& serverRepo, QWidget* parent)
     : QMainWindow(parent),
     currentFlight(flight),
-    ticketService(ticketService)
+    serverRepo(serverRepo)
 {
     ui.setupUi(this);
     setWindowTitle("Buy Ticket");
@@ -15,12 +15,9 @@ BuyTicketWindow::BuyTicketWindow(Flight flight, TicketService& ticketService, QW
         .arg(QString::fromStdString(flight.airport))
         .arg(QString::fromStdString(flight.departureDateTime)));
 
-    ui.availableSeatsLabel->setText(QString("Available seats: %1")
-        .arg(flight.availableSeats));
-
+    ui.availableSeatsLabel->setText(QString("Available seats: %1").arg(flight.availableSeats));
     ui.numberOfSeatsInput->setMinimum(1);
     ui.numberOfSeatsInput->setMaximum(flight.availableSeats);
-
     ui.statusLabel->setWordWrap(true);
 
     connect(ui.addTouristButton, &QPushButton::clicked, this, &BuyTicketWindow::onAddTouristClicked);
@@ -34,8 +31,7 @@ void BuyTicketWindow::onAddTouristClicked() {
     QString name = QInputDialog::getText(this, "Add Tourist", "Tourist name:",
         QLineEdit::Normal, "", &ok);
     if (ok && !name.isEmpty()) {
-        Tourist t(0, 0, name.toStdString());
-        tourists.push_back(t);
+        tourists.push_back(TouristModel(0, 0, name.toStdString()));
         ui.touristsList->addItem(name);
     }
 }
@@ -54,21 +50,18 @@ void BuyTicketWindow::onBuyTicketClicked() {
     if ((int)tourists.size() != numberOfSeats) {
         ui.statusLabel->setStyleSheet("color: red;");
         ui.statusLabel->setText(QString("Please add exactly %1 tourist(s).")
-            .arg(numberOfSeats).toStdString().c_str());
+            .arg(numberOfSeats));
         return;
     }
 
-    Ticket ticket(0, currentFlight.id, customerName, customerAddress, numberOfSeats, "2024-03-20");
-    ticket.tourists.clear();
-    for (auto& t : tourists)
-        ticket.tourists.push_back(&t);
-
-    Ticket* result = ticketService.buyTicket(ticket);
+    Ticket ticket(0, currentFlight.id, customerName, customerAddress, numberOfSeats, "");
+    Ticket* result = serverRepo.buyTicket(ticket, tourists);
 
     if (result) {
         ui.statusLabel->setStyleSheet("color: green;");
         ui.statusLabel->setText(QString("Ticket purchased! ID: %1").arg(result->id));
         ui.buyTicketButton->setEnabled(false);
+        delete result;
     }
     else {
         ui.statusLabel->setStyleSheet("color: red;");

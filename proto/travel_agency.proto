@@ -1,0 +1,89 @@
+syntax = "proto3";
+
+package travel_agency;
+
+// Models
+message Flight {
+    int32 id = 1;
+    string destination = 2;
+    string departure_date_time = 3;
+    string airport = 4;
+    int32 total_seats = 5;
+    int32 available_seats = 6;
+}
+
+message Ticket {
+    int32 id = 1;
+    int32 flight_id = 2;
+    string customer_name = 3;
+    string customer_address = 4;
+    int32 number_of_seats = 5;
+    string purchase_date = 6;
+    repeated Tourist tourists = 7;
+}
+
+message Tourist {
+    int32 id = 1;
+    int32 ticket_id = 2;
+    string name = 3;
+}
+
+message Employee {
+    int32 id = 1;
+    string username = 2;
+    string name = 3;
+}
+
+// Requests
+message GetFlightsRequest {}
+
+message SearchFlightsRequest {
+    string destination = 1;
+}
+
+message LoginRequest {
+    string username = 1;
+    string password = 2;
+}
+
+message BuyTicketRequest {
+    Ticket ticket = 1;
+}
+
+// Responses
+message FlightListResponse {
+    repeated Flight flights = 1;
+    bool success = 2;
+    string error = 3;
+}
+
+message LoginResponse {
+    Employee employee = 1;
+    bool success = 2;
+    string error = 3;
+}
+
+message BuyTicketResponse {
+    Ticket ticket = 1;
+    bool success = 2;
+    string error = 3;
+}
+
+message Request {
+    string type = 1;
+    string search_query = 2;
+    string username = 3;
+    string password = 4;
+    Ticket ticket = 5;
+    int32 flight_id = 6;
+}
+
+message Response {
+    string type = 1;
+    bool success = 2;
+    string error = 3;
+    repeated Flight flights = 4;
+    Employee employee = 5;
+    Ticket ticket = 6;
+    repeated Ticket tickets = 7;
+}

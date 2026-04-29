@@ -43,3 +43,33 @@ Week 6:
   - `travel_agency_system.ui` - login window
   - `MainWindow.ui` - flight search and listing
   - `BuyTicketWindow.ui` - ticket purchasing with tourist management
+
+-----
+
+Week 8:
+- **Method:** Updated main branch with networking files
+- **Changes:** Connected the C++ client to the Python server using sockets and Protocol Buffers
+- **Protocol Buffers:**
+  - Defined `travel_agency.proto` with message types for all models, requests and responses
+  - Auto-generated Python and C++ code from the proto file
+  - All client-server communication is serialized using protobuf binary format
+- **Python Server (`src/server.py`):**
+  - Socket server on port 55555 using Python's `socket` library
+  - Handles multiple clients simultaneously using threads
+  - Processes requests: `GET_FLIGHTS`, `SEARCH_FLIGHTS`, `LOGIN`, `BUY_TICKET`, `GET_TICKETS`
+- **C++ Client (`ServerRepository.h`):**
+  - Replaced in-memory repositories with `ServerRepository`
+  - Opens a socket connection per request, sends protobuf `Request`, receives protobuf `Response`
+- **Added service layer to Python project:**
+  - `FlightService`, `TicketService`, `EmployeeService`
+
+-----
+
+Week 9:
+- **Method:** Updated main branch with notification files
+- **Changes:** Implemented real-time client notifications using a second persistent socket connection
+  - Each C++ client opens a second connection on port 55556 (notification port)
+  - Server keeps all notification connections open and broadcasts `REFRESH` when a ticket is bought
+  - C++ client listens on a background thread using `NotificationListener`
+  - Qt signals/slots with `QueuedConnection` safely trigger UI refresh from the background thread
+- **Result:** All open client windows automatically update their flight tables when any client buys a ticket

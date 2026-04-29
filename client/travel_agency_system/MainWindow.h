@@ -1,17 +1,15 @@
 #pragma once
 #include <QMainWindow>
 #include "ui_MainWindow.h"
-#include "FlightService.h"
-#include "TicketService.h"
+#include "ServerRepository.h"
 #include "Employee.h"
-#include "BuyTicketWindow.h"
+#include "NotificationListener.h"
 
 class MainWindow : public QMainWindow {
     Q_OBJECT
 
 public:
-    MainWindow(Employee* employee, FlightService& flightService,
-        TicketService& ticketService, QWidget* parent = nullptr);
+    MainWindow(Employee* employee, ServerRepository& serverRepo, QWidget* parent = nullptr);
     ~MainWindow();
 
 private slots:
@@ -19,12 +17,13 @@ private slots:
     void onShowAllClicked();
     void onLogoutClicked();
     void onBuyTicketClicked();
+    void onViewTicketsClicked();
 
 private:
     Ui::MainWindowClass ui;
     Employee* currentEmployee;
-    FlightService& flightService;
-    TicketService& ticketService;
+    ServerRepository& serverRepo;
+    NotificationListener* notificationListener;
 
     void displayFlights(std::vector<Flight> flights);
 };

@@ -2,7 +2,7 @@
 #include <string>
 #include <vector>
 
-class Tourist;
+class TouristModel;
 
 class Ticket {
 public:
@@ -12,8 +12,12 @@ public:
     std::string customerAddress;
     int numberOfSeats;
     std::string purchaseDate;
-    std::vector<Tourist*> tourists;
+    std::vector<TouristModel*> tourists;
 
-    Ticket(int id, int flightId, std::string customerName, std::string customerAddress, int numberOfSeats, std::string purchaseDate)
-        : id(id), flightId(flightId), customerName(customerName), customerAddress(customerAddress), numberOfSeats(numberOfSeats), purchaseDate(purchaseDate) {}
+    Ticket(int id, int flightId, std::string customerName,
+        std::string customerAddress, int numberOfSeats, std::string purchaseDate)
+        : id(id), flightId(flightId), customerName(customerName),
+        customerAddress(customerAddress), numberOfSeats(numberOfSeats),
+        purchaseDate(purchaseDate) {
+    }
 };
