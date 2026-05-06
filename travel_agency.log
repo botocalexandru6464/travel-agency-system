@@ -91,3 +91,112 @@
 2026-03-23 10:20:13,584 - src.repository.db_flight_repository - INFO - Found 2 flights
 2026-04-29 08:14:11,482 - root - INFO - Logging configured successfully
 2026-04-29 08:26:20,169 - root - INFO - Logging configured successfully
+2026-04-29 18:39:55,769 - root - INFO - Logging configured successfully
+2026-04-29 18:45:23,313 - __main__ - INFO - New client connected: ('127.0.0.1', 52433)
+2026-04-29 18:45:23,316 - __main__ - INFO - Received request type: LOGIN
+2026-04-29 18:45:23,316 - src.repository.db_employee_repository - INFO - Authentication attempt for: alex64
+2026-04-29 18:45:23,317 - src.repository.db_employee_repository - INFO - Looking up employee: alex64
+2026-04-29 18:45:23,318 - src.repository.db_employee_repository - INFO - Employee found: alex64
+2026-04-29 18:45:23,318 - src.repository.db_employee_repository - INFO - Authentication successful: alex64
+2026-04-29 18:45:23,390 - __main__ - INFO - New client connected: ('127.0.0.1', 52434)
+2026-04-29 18:45:23,391 - __main__ - INFO - Received request type: GET_FLIGHTS
+2026-04-29 18:45:23,391 - src.repository.db_flight_repository - INFO - Getting all flights
+2026-04-29 18:45:23,392 - src.repository.db_flight_repository - INFO - Found 4 flights
+2026-04-29 18:45:23,899 - __main__ - INFO - Notification listener connected: ('127.0.0.1', 52435)
+2026-04-29 18:45:38,299 - __main__ - INFO - New client connected: ('127.0.0.1', 52436)
+2026-04-29 18:45:38,301 - __main__ - INFO - Received request type: LOGIN
+2026-04-29 18:45:38,302 - src.repository.db_employee_repository - INFO - Authentication attempt for: alex64
+2026-04-29 18:45:38,302 - src.repository.db_employee_repository - INFO - Looking up employee: alex64
+2026-04-29 18:45:38,304 - src.repository.db_employee_repository - INFO - Employee found: alex64
+2026-04-29 18:45:38,304 - src.repository.db_employee_repository - INFO - Authentication successful: alex64
+2026-04-29 18:45:38,340 - __main__ - INFO - New client connected: ('127.0.0.1', 52437)
+2026-04-29 18:45:38,340 - __main__ - INFO - Received request type: GET_FLIGHTS
+2026-04-29 18:45:38,341 - src.repository.db_flight_repository - INFO - Getting all flights
+2026-04-29 18:45:38,341 - src.repository.db_flight_repository - INFO - Found 4 flights
+2026-04-29 18:45:38,845 - __main__ - INFO - Notification listener connected: ('127.0.0.1', 52438)
+2026-04-29 18:45:52,602 - __main__ - INFO - New client connected: ('127.0.0.1', 52440)
+2026-04-29 18:45:52,603 - __main__ - INFO - Received request type: GET_TICKETS
+2026-04-29 18:45:52,603 - src.repository.db_ticket_repository - INFO - Getting tickets for flight 3
+2026-04-29 18:45:52,604 - src.repository.db_ticket_repository - INFO - Found 0 tickets
+2026-04-29 18:46:04,749 - __main__ - INFO - New client connected: ('127.0.0.1', 52442)
+2026-04-29 18:46:04,750 - __main__ - INFO - Received request type: GET_TICKETS
+2026-04-29 18:46:04,750 - src.repository.db_ticket_repository - INFO - Getting tickets for flight 1
+2026-04-29 18:46:04,751 - src.repository.db_ticket_repository - INFO - Found 3 tickets
+2026-04-29 18:46:47,870 - __main__ - INFO - New client connected: ('127.0.0.1', 52473)
+2026-04-29 18:46:47,870 - __main__ - INFO - Received request type: BUY_TICKET
+2026-04-29 18:46:47,871 - src.repository.db_flight_repository - INFO - Updating flight 1: sold 1 seats
+2026-04-29 18:46:47,882 - src.repository.db_flight_repository - INFO - Flight 1 updated successfully
+2026-04-29 18:46:47,882 - src.repository.db_ticket_repository - INFO - Purchasing ticket for ad
+2026-04-29 18:46:47,888 - src.repository.db_ticket_repository - INFO - Ticket 4 purchased successfully
+2026-04-29 18:46:47,888 - __main__ - INFO - Broadcasting notification: REFRESH
+2026-04-29 18:46:47,889 - __main__ - INFO - New client connected: ('127.0.0.1', 52474)
+2026-04-29 18:46:47,890 - __main__ - INFO - Received request type: GET_FLIGHTS
+2026-04-29 18:46:47,890 - src.repository.db_flight_repository - INFO - Getting all flights
+2026-04-29 18:46:47,891 - src.repository.db_flight_repository - INFO - Found 4 flights
+2026-04-29 18:46:47,909 - __main__ - INFO - New client connected: ('127.0.0.1', 52475)
+2026-04-29 18:46:47,910 - __main__ - INFO - Received request type: GET_FLIGHTS
+2026-04-29 18:46:47,911 - src.repository.db_flight_repository - INFO - Getting all flights
+2026-04-29 18:46:47,911 - src.repository.db_flight_repository - INFO - Found 4 flights
+2026-04-29 18:48:17,989 - root - INFO - Logging configured successfully
+2026-04-29 18:50:47,481 - __main__ - INFO - New client connected: ('127.0.0.1', 52528)
+2026-04-29 18:50:47,483 - __main__ - INFO - Received request type: LOGIN
+2026-04-29 18:50:47,483 - src.repository.db_employee_repository - INFO - Authentication attempt for: alex64
+2026-04-29 18:50:47,484 - src.repository.db_employee_repository - INFO - Looking up employee: alex64
+2026-04-29 18:50:47,485 - src.repository.db_employee_repository - INFO - Employee found: alex64
+2026-04-29 18:50:47,486 - src.repository.db_employee_repository - INFO - Authentication successful: alex64
+2026-04-29 18:50:47,527 - __main__ - INFO - New client connected: ('127.0.0.1', 52529)
+2026-04-29 18:50:47,527 - __main__ - INFO - Received request type: GET_FLIGHTS
+2026-04-29 18:50:47,528 - src.repository.db_flight_repository - INFO - Getting all flights
+2026-04-29 18:50:47,528 - src.repository.db_flight_repository - INFO - Found 4 flights
+2026-04-29 18:50:48,031 - __main__ - INFO - Notification listener connected: ('127.0.0.1', 52530)
+2026-04-29 18:50:55,798 - __main__ - INFO - New client connected: ('127.0.0.1', 52531)
+2026-04-29 18:50:55,799 - __main__ - INFO - Received request type: LOGIN
+2026-04-29 18:50:55,799 - src.repository.db_employee_repository - INFO - Authentication attempt for: alex64
+2026-04-29 18:50:55,800 - src.repository.db_employee_repository - INFO - Looking up employee: alex64
+2026-04-29 18:50:55,800 - src.repository.db_employee_repository - INFO - Employee found: alex64
+2026-04-29 18:50:55,800 - src.repository.db_employee_repository - INFO - Authentication successful: alex64
+2026-04-29 18:50:55,823 - __main__ - INFO - New client connected: ('127.0.0.1', 52532)
+2026-04-29 18:50:55,823 - __main__ - INFO - Received request type: GET_FLIGHTS
+2026-04-29 18:50:55,824 - src.repository.db_flight_repository - INFO - Getting all flights
+2026-04-29 18:50:55,824 - src.repository.db_flight_repository - INFO - Found 4 flights
+2026-04-29 18:50:56,328 - __main__ - INFO - Notification listener connected: ('127.0.0.1', 52533)
+2026-04-29 18:51:11,707 - __main__ - INFO - New client connected: ('127.0.0.1', 52534)
+2026-04-29 18:51:11,709 - __main__ - INFO - Received request type: BUY_TICKET
+2026-04-29 18:51:11,710 - src.repository.db_flight_repository - INFO - Updating flight 3: sold 1 seats
+2026-04-29 18:51:11,725 - src.repository.db_flight_repository - INFO - Flight 3 updated successfully
+2026-04-29 18:51:11,726 - src.repository.db_ticket_repository - INFO - Purchasing ticket for asdfsa
+2026-04-29 18:51:11,736 - src.repository.db_ticket_repository - INFO - Ticket 5 purchased successfully
+2026-04-29 18:51:11,737 - __main__ - INFO - Broadcasting notification: REFRESH
+2026-04-29 18:51:11,739 - __main__ - INFO - New client connected: ('127.0.0.1', 52535)
+2026-04-29 18:51:11,742 - __main__ - INFO - Received request type: GET_FLIGHTS
+2026-04-29 18:51:11,742 - src.repository.db_flight_repository - INFO - Getting all flights
+2026-04-29 18:51:11,744 - src.repository.db_flight_repository - INFO - Found 4 flights
+2026-04-29 18:51:11,754 - __main__ - INFO - New client connected: ('127.0.0.1', 52536)
+2026-04-29 18:51:11,755 - __main__ - INFO - Received request type: GET_FLIGHTS
+2026-04-29 18:51:11,755 - src.repository.db_flight_repository - INFO - Getting all flights
+2026-04-29 18:51:11,756 - src.repository.db_flight_repository - INFO - Found 4 flights
+2026-05-06 10:38:00,629 - root - INFO - Logging configured successfully
+2026-05-06 10:46:46,174 - __main__ - INFO - New client connected: ('127.0.0.1', 54251)
+2026-05-06 10:46:46,177 - __main__ - INFO - Received request type: LOGIN
+2026-05-06 10:46:46,177 - src.repository.db_employee_repository - INFO - Authentication attempt for: alex64
+2026-05-06 10:46:46,178 - src.repository.db_employee_repository - INFO - Looking up employee: alex64
+2026-05-06 10:46:46,181 - src.repository.db_employee_repository - INFO - Employee found: alex64
+2026-05-06 10:46:46,181 - src.repository.db_employee_repository - INFO - Authentication successful: alex64
+2026-05-06 10:46:46,249 - __main__ - INFO - New client connected: ('127.0.0.1', 54252)
+2026-05-06 10:46:46,250 - __main__ - INFO - Received request type: GET_FLIGHTS
+2026-05-06 10:46:46,250 - src.repository.orm_flight_repository - INFO - ORM: Getting all flights
+2026-05-06 10:46:46,766 - __main__ - INFO - Notification listener connected: ('127.0.0.1', 54253)
+2026-05-06 10:46:51,766 - __main__ - INFO - New client connected: ('127.0.0.1', 54254)
+2026-05-06 10:46:51,766 - __main__ - INFO - Received request type: GET_TICKETS
+2026-05-06 10:46:51,766 - src.repository.db_ticket_repository - INFO - Getting tickets for flight 3
+2026-05-06 10:46:51,767 - src.repository.db_ticket_repository - INFO - Found 1 tickets
+2026-05-06 10:47:13,279 - __main__ - INFO - New client connected: ('127.0.0.1', 54258)
+2026-05-06 10:47:13,280 - __main__ - INFO - Received request type: BUY_TICKET
+2026-05-06 10:47:13,280 - src.repository.orm_flight_repository - INFO - ORM: Updating flight 2: sold 2 seats
+2026-05-06 10:47:13,293 - src.repository.orm_flight_repository - INFO - ORM: Flight 2 updated successfully
+2026-05-06 10:47:13,293 - src.repository.db_ticket_repository - INFO - Purchasing ticket for bob
+2026-05-06 10:47:13,299 - src.repository.db_ticket_repository - INFO - Ticket 6 purchased successfully
+2026-05-06 10:47:13,300 - __main__ - INFO - Broadcasting notification: REFRESH
+2026-05-06 10:47:13,317 - __main__ - INFO - New client connected: ('127.0.0.1', 54259)
+2026-05-06 10:47:13,318 - __main__ - INFO - Received request type: GET_FLIGHTS
+2026-05-06 10:47:13,318 - src.repository.orm_flight_repository - INFO - ORM: Getting all flights

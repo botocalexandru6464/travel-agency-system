@@ -73,3 +73,16 @@ Week 9:
   - C++ client listens on a background thread using `NotificationListener`
   - Qt signals/slots with `QueuedConnection` safely trigger UI refresh from the background thread
 - **Result:** All open client windows automatically update their flight tables when any client buys a ticket
+
+-----
+
+Week 10 (ORM):
+- **Method:** Updated main branch with ORM implementation
+- **Changes:** Replaced raw SQL flight repository with SQLAlchemy ORM
+- **New files:**
+  - `src/orm/flight_orm.py` - SQLAlchemy model for Flight entity
+  - `src/repository/orm_flight_repository.py` - Flight repository using SQLAlchemy
+- **How it works:**
+  - `FlightOrm` maps the `flights` table to a Python class using SQLAlchemy's `declarative_base`
+  - `OrmFlightRepository` uses SQLAlchemy `Session` to query and update flights instead of raw SQL
+  - The server now uses `OrmFlightRepository` instead of `DbFlightRepository` for all flight operations

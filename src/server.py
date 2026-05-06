@@ -3,7 +3,7 @@ import threading
 import logging
 from src.utils.logging_config import setup_logging
 from src.database.connection import DatabaseConnection
-from src.repository.db_flight_repository import DbFlightRepository
+from src.repository.orm_flight_repository import OrmFlightRepository
 from src.repository.db_ticket_repository import DbTicketRepository
 from src.repository.db_employee_repository import DbEmployeeRepository
 from src.service.flight_service import FlightService
@@ -22,7 +22,7 @@ class Server:
         self.db = DatabaseConnection()
         self.db.get_connection()
 
-        flight_repo = DbFlightRepository(self.db)
+        flight_repo = OrmFlightRepository()
         ticket_repo = DbTicketRepository(self.db)
         employee_repo = DbEmployeeRepository(self.db)
 
@@ -66,7 +66,6 @@ class Server:
             print("Client registered as notification listener")
             with self.notification_lock:
                 self.notification_clients.append(client_socket)
-            # Start a thread to keep the connection alive
             thread = threading.Thread(target=self.keep_alive, args=(client_socket,))
             thread.daemon = True
             thread.start()
