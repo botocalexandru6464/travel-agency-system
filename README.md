@@ -86,3 +86,17 @@ Week 10 (ORM):
   - `FlightOrm` maps the `flights` table to a Python class using SQLAlchemy's `declarative_base`
   - `OrmFlightRepository` uses SQLAlchemy `Session` to query and update flights instead of raw SQL
   - The server now uses `OrmFlightRepository` instead of `DbFlightRepository` for all flight operations
+
+-----
+
+Week 11 (REST):
+- **Method:** Updated main branch with REST API
+- **Changes:** Implemented REST services for the Flight entity using Flask
+- **New file:** `src/rest_server.py`
+- **Endpoints:**
+  - `GET /flights` — get all flights
+  - `GET /flights/<id>` — get flight by id
+  - `POST /flights` — create a new flight (id generated server-side)
+  - `PUT /flights/<id>` — update a flight
+  - `DELETE /flights/<id>` — delete a flight
+- **Tested using:** Postman

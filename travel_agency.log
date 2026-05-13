@@ -200,3 +200,48 @@
 2026-05-06 10:47:13,317 - __main__ - INFO - New client connected: ('127.0.0.1', 54259)
 2026-05-06 10:47:13,318 - __main__ - INFO - Received request type: GET_FLIGHTS
 2026-05-06 10:47:13,318 - src.repository.orm_flight_repository - INFO - ORM: Getting all flights
+2026-05-06 16:24:07,818 - root - INFO - Logging configured successfully
+2026-05-06 16:24:29,644 - __main__ - INFO - New client connected: ('127.0.0.1', 54675)
+2026-05-06 16:24:29,648 - __main__ - INFO - Received request type: LOGIN
+2026-05-06 16:24:29,648 - src.repository.db_employee_repository - INFO - Authentication attempt for: alex64
+2026-05-06 16:24:29,649 - src.repository.db_employee_repository - INFO - Looking up employee: alex64
+2026-05-06 16:24:29,650 - src.repository.db_employee_repository - INFO - Employee found: alex64
+2026-05-06 16:24:29,651 - src.repository.db_employee_repository - INFO - Authentication successful: alex64
+2026-05-06 16:24:29,734 - __main__ - INFO - New client connected: ('127.0.0.1', 54676)
+2026-05-06 16:24:29,735 - __main__ - INFO - Received request type: GET_FLIGHTS
+2026-05-06 16:24:29,736 - src.repository.orm_flight_repository - INFO - ORM: Getting all flights
+2026-05-06 16:24:30,250 - __main__ - INFO - Notification listener connected: ('127.0.0.1', 54677)
+2026-05-06 16:24:44,375 - __main__ - INFO - New client connected: ('127.0.0.1', 54680)
+2026-05-06 16:24:44,376 - __main__ - INFO - Received request type: BUY_TICKET
+2026-05-06 16:24:44,376 - src.repository.orm_flight_repository - INFO - ORM: Updating flight 2: sold 1 seats
+2026-05-06 16:24:44,395 - src.repository.orm_flight_repository - INFO - ORM: Flight 2 updated successfully
+2026-05-06 16:24:44,395 - src.repository.db_ticket_repository - INFO - Purchasing ticket for adfas
+2026-05-06 16:24:44,402 - src.repository.db_ticket_repository - INFO - Ticket 7 purchased successfully
+2026-05-06 16:24:44,403 - __main__ - INFO - Broadcasting notification: REFRESH
+2026-05-06 16:24:44,434 - __main__ - INFO - New client connected: ('127.0.0.1', 54681)
+2026-05-06 16:24:44,435 - __main__ - INFO - Received request type: GET_FLIGHTS
+2026-05-06 16:24:44,435 - src.repository.orm_flight_repository - INFO - ORM: Getting all flights
+2026-05-13 14:20:50,173 - root - INFO - Logging configured successfully
+2026-05-13 14:20:50,419 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-05-13 14:20:50,419 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2026-05-13 14:20:50,445 - werkzeug - INFO -  * Restarting with watchdog (windowsapi)
+2026-05-13 14:20:51,273 - root - INFO - Logging configured successfully
+2026-05-13 14:20:51,325 - werkzeug - WARNING -  * Debugger is active!
+2026-05-13 14:20:51,334 - werkzeug - INFO -  * Debugger PIN: 671-593-188
+2026-05-13 14:29:10,629 - src.repository.orm_flight_repository - INFO - ORM: Getting all flights
+2026-05-13 14:29:10,639 - werkzeug - INFO - 127.0.0.1 - - [13/May/2026 14:29:10] "GET /flights HTTP/1.1" 200 -
+2026-05-13 14:29:44,815 - src.repository.orm_flight_repository - INFO - ORM: Getting flight by id: 1
+2026-05-13 14:29:44,820 - werkzeug - INFO - 127.0.0.1 - - [13/May/2026 14:29:44] "GET /flights/1 HTTP/1.1" 200 -
+2026-05-13 14:30:14,037 - src.repository.orm_flight_repository - INFO - ORM: Getting all flights
+2026-05-13 14:30:14,039 - werkzeug - INFO - 127.0.0.1 - - [13/May/2026 14:30:14] "GET /flights HTTP/1.1" 200 -
+2026-05-13 14:32:37,802 - src.repository.orm_flight_repository - INFO - ORM: Saving flight to Rome
+2026-05-13 14:32:37,817 - werkzeug - INFO - 127.0.0.1 - - [13/May/2026 14:32:37] "[35m[1mPOST /flights HTTP/1.1[0m" 201 -
+2026-05-13 14:33:39,100 - src.repository.orm_flight_repository - INFO - ORM: Updating flight 5
+2026-05-13 14:33:39,120 - werkzeug - INFO - 127.0.0.1 - - [13/May/2026 14:33:39] "PUT /flights/5 HTTP/1.1" 200 -
+2026-05-13 14:34:18,269 - src.repository.orm_flight_repository - INFO - ORM: Deleting flight 5
+2026-05-13 14:34:18,276 - werkzeug - INFO - 127.0.0.1 - - [13/May/2026 14:34:18] "DELETE /flights/5 HTTP/1.1" 200 -
+2026-05-13 14:34:41,122 - src.repository.orm_flight_repository - INFO - ORM: Getting flight by id: 5
+2026-05-13 14:34:41,124 - werkzeug - INFO - 127.0.0.1 - - [13/May/2026 14:34:41] "[33mGET /flights/5 HTTP/1.1[0m" 404 -
+2026-05-13 14:34:52,217 - src.repository.orm_flight_repository - INFO - ORM: Getting all flights
+2026-05-13 14:34:52,219 - werkzeug - INFO - 127.0.0.1 - - [13/May/2026 14:34:52] "GET /flights HTTP/1.1" 200 -

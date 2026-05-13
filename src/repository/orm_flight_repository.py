@@ -71,3 +71,55 @@ class OrmFlightRepository:
                 return True
             self.logger.warning(f"ORM: Failed to update flight {flight_id}")
             return False
+
+    def find_by_id(self, flight_id):
+        self.logger.info(f"ORM: Getting flight by id: {flight_id}")
+        with Session(self.engine) as session:
+            orm_flight = session.query(FlightOrm).filter(FlightOrm.id == flight_id).first()
+            if orm_flight:
+                return self._to_model(orm_flight)
+            return None
+
+    def save(self, flight):
+        self.logger.info(f"ORM: Saving flight to {flight.destination}")
+        with Session(self.engine) as session:
+            orm_flight = FlightOrm(
+                destination=flight.destination,
+                departure_datetime=f"{flight.departure_date}T{flight.departure_time}",
+                airport=flight.airport,
+                total_seats=flight.total_seats,
+                available_seats=flight.total_seats
+            )
+            session.add(orm_flight)
+            session.commit()
+            session.refresh(orm_flight)
+            return self._to_model(orm_flight)
+
+    def update(self, flight_id, data):
+        self.logger.info(f"ORM: Updating flight {flight_id}")
+        with Session(self.engine) as session:
+            orm_flight = session.query(FlightOrm).filter(FlightOrm.id == flight_id).first()
+            if not orm_flight:
+                return None
+            if 'destination' in data:
+                orm_flight.destination = data['destination']
+            if 'departure_datetime' in data:
+                orm_flight.departure_datetime = data['departure_datetime']
+            if 'airport' in data:
+                orm_flight.airport = data['airport']
+            if 'total_seats' in data:
+                orm_flight.total_seats = data['total_seats']
+            if 'available_seats' in data:
+                orm_flight.available_seats = data['available_seats']
+            session.commit()
+            return self._to_model(orm_flight)
+
+    def delete(self, flight_id):
+        self.logger.info(f"ORM: Deleting flight {flight_id}")
+        with Session(self.engine) as session:
+            orm_flight = session.query(FlightOrm).filter(FlightOrm.id == flight_id).first()
+            if not orm_flight:
+                return False
+            session.delete(orm_flight)
+            session.commit()
+            return True
