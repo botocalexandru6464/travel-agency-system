@@ -3,9 +3,11 @@ from src.repository.orm_flight_repository import OrmFlightRepository
 from src.model.flight import Flight
 from src.utils.logging_config import setup_logging
 from datetime import datetime
+from flask_cors import CORS
 
 setup_logging()
 app = Flask(__name__)
+CORS(app)
 flight_repo = OrmFlightRepository()
 
 def flight_to_dict(flight):
